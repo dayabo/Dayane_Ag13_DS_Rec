@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css"  href="reset.css"> <!-- o link  de reset vem acima do link css -->
+    <link rel="stylesheet" type="text/css" href="estilo.css"> <!--css em externo-->
+    <title>Agenda 13</title> <!--título da aba da página-->
+    <style> /* css em interno */
+       body {
+       font-family: Arial, sans-serif;       /* tipo de fonte */
+       font-size: 30px;                      /* tamanho da fonte */
+       background-color: #030303;      /* cor do fundo da página */
+    
+     }
+       header { 
+       background-color: #450202;
+       color: white;
+       padding: 30px;
+       text-align: center;
+     }  
+       footer {
+       background-color: #450202;
+       color: white;
+       text-align: center;
+       padding: 10px;
+       position: fixed;           /* fixa o rodapé na parte inferior da página */
+       width: 100%;
+       bottom: 0;
+     }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="color: rgb(241, 241, 246)">Meu Portal de Entretenimento Digital</h1>  <!--css em inline-->
+    </header>
+    <main>
+        <div class="container">   <!--classe usada para agrupar os itens e aplicar o estilo-->
+            <div class="filmes_series">
+              <h2>Filmes e Séries</h2>
+              <img src="imagens/gife454xsaa8wv-_3e8071e7.jpeg" alt="Filmes" width="300" height="200">
+              <p id="margem">O que é um filme? Um filme é uma obra audiovisual que conta
+                 uma história por meio de imagens em movimento, acompanhadas de som e música. 
+                 Ele pode ser exibido em cinemas, televisão ou plataformas de streaming.
+              </p>
+              <img src="imagens/serie.jpg" alt="Séries La Casa de Papel" width="300" height="200">
+              <p id="margem">O que é uma série? Uma série é uma produção audiovisual que se desenvolve em episódios, geralmente exibidos sequencialmente 
+                 nos cinemas ou plataformas e, geralmente, cada episódio possui uma
+                 conclusão parcial, mas que se conecta à história geral.
+              </p>
+            </div>
+          <div class="musica_podcasts">
+              <h2>Música e Podcasts</h2>
+              <img src="imagens/alem-de-diversao-musica-desempenha-importante-papel-socioeducacional_g.webp" alt="Instrumentos Músicais" width="300" height="200">
+              <p id="margem">A música é a arte de combinar sons e silêncios de 
+                 forma organizada ao longo do tempo.
+              </p>
+               <img src="imagens/podcast-tecnologia.jpg" alt="Podcasts" width="300" height="200">
+               <p id="margem">Um podcast é um programa de áudio ou vídeo sob demanda 
+                 pela internet. Semelhante a um programa de rádio,
+                 a diferença é que o conteúdo fica gravado e organizado em episódios, 
+                 permitindo que você escolha exatamente o que, quando e onde quer ouvir ou assistir.
+                </p>
+          </div>
+               <div class="games_tecnologia">
+               <h2>Games e Tecnologia</h2>
+               <img src="imagens/tecnologia.jpg" alt="Tecnologia" width="300" height="200">
+               <p id="margem">A tecnologia é o conjunto de conhecimentos e técnicas
+                 utilizadas para resolver problemas e criar novos produtos ou serviços.
+               </p>
+              <img src="imagens/game.webp" alt="Games" width="300" height="200">
+               <p id="margem">Os games são entretenimentos interativos que envolvem jogadores
+                  em ambientes virtuais, onde eles podem assumir papéis e tomar
+                  decisões que afetam o desenrolar da história.
+              </p>
+            </div>
+        </div>
+       
+    </main>
+    <footer>
+        <p id="rodape">&copy; 2026 Meu Portal de Entretenimento. Todos os direitos reservados.</p> <!--ID usado para um unico elemento-->
+    </footer>
+</body>
+</html>

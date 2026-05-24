@@ -1,0 +1,43 @@
+/* css externo */
+  main {
+  padding: 20px;                 /* tamanho do fundo*/
+ }
+ /* . = Classe */
+   .container {
+    display: flex;                /* divide o container em linhas flexíveis */
+    flex-wrap: wrap;              /* permite que os itens quebrem para a próxima responsiva */
+    gap: 20px;                  /* espaço lateralentre os itens */
+  }
+   .filmes_series, .musica_podcasts, .games_tecnologia {
+   background-color: rgb(90, 4, 50);                 /*cor do fundo*/
+   border-radius: 8px;                               /* borda arredondada */
+   box-shadow: 0 8px 12px rgba(241, 4, 4, 0.1);    /* sombra para dar profundidade */
+   padding: 10px;                                   /* tamanho do fundo*/
+   flex: 1 1 calc(33% - 40px);                      /* largura responsiva para coluna com espaçamento */
+   font-size: 25px;
+  }
+  #rodape {   /* # = Id */
+   color: #666;                         /* cor do texto*/
+   text-align: center;                   /* centraliza o texto*/
+   font-size: 14px;               /* tamanho da fonte */
+  }
+   #margem {                            /*ID usado para um unico elemento */
+   margin-bottom: 100px;              /* margem superior para separar do conteúdo acima */
+ }
+   h2 {
+   color: #fcf8f8;
+   text-align: center;
+ }
+   p {
+   color: #fcf8f8;
+   text-align:center;                /*centraliza o texto */
+    font-size: 16px;
+   margin-top: 20px;            
+ }
+    img {
+    display: block;                   /* remove o espaço em branco abaixo da imagem */
+    margin: 0 auto;                   /* centraliza a imagem horizontalmente */
+    border-radius: 4px;               /* borda arredondada para as imagens */
+    margin-top: 50px;               /* margem superior para separar do conteúdo acima */
+    }
+  
